@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif
+}
+
+main {
+    text-align: center;
+    line-height: 1.6;
+    
+    width: 400px;
+    margin: 50px auto;
+}
+
+main h1 {
+    font-weight: bold;
+}
+
+main label, input {
+    display: block;
+}
+
+main label {
+    margin: 20px 0 10px
+}
+
+main input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;;
+}
+
+main button {
+    padding: 10px 20px;
+    margin: 20px 0;
+
+    border-radius: 5px;
+}
+
+main input:focus {
+    background-color: #eee;
+}
+
+main button:hover {
+    background-color: #ccc;
+    cursor: pointer;
+}
